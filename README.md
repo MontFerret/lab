@@ -1435,6 +1435,9 @@ Lab compiles and executes the script; it is not a syntax-only checker. When a fu
 
 ## Contributing
 
+Use the [local verification guide](docs/development/engineering.md#verification) to choose checks and
+[REVIEW.md](REVIEW.md) to review and report the change.
+
 ### 🤝 How to Contribute
 
 We welcome contributions to Lab. To get started:
