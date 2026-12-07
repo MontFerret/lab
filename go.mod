@@ -4,9 +4,9 @@ go 1.26.0
 
 require (
 	github.com/Masterminds/sprig/v3 v3.3.0
-	github.com/MontFerret/api v1.0.0-alpha.21
-	github.com/MontFerret/ferret/v2 v2.0.0-alpha.62
-	github.com/MontFerret/wire v1.0.0-alpha.4
+	github.com/MontFerret/api v1.0.0-alpha.22
+	github.com/MontFerret/ferret/v2 v2.0.0-alpha.64
+	github.com/MontFerret/wire v1.0.0-alpha.6
 	github.com/go-git/go-billy/v5 v5.9.2
 	github.com/go-git/go-git/v5 v5.19.3
 	github.com/go-waitfor/waitfor v1.1.0
