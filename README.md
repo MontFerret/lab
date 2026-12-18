@@ -7,6 +7,9 @@
 <!-- 	<a href="https://codecov.io/gh/MontFerret/lab">
 		<img alt="Code coverage" src="https://codecov.io/gh/MontFerret/lab/branch/master/graph/badge.svg" />
 	</a> -->
+	<a href="https://t.me/montferret_chat">
+		<img alt="Telegram Group" src="https://raw.githubusercontent.com/Patrolavia/telegram-badge/master/chat.svg">
+	</a>
 	<a href="https://github.com/MontFerret/lab/releases">
 		<img alt="Lab release" src="https://img.shields.io/github/release/MontFerret/lab.svg">
 	</a>
