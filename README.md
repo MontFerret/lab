@@ -7,9 +7,6 @@
 <!-- 	<a href="https://codecov.io/gh/MontFerret/lab">
 		<img alt="Code coverage" src="https://codecov.io/gh/MontFerret/lab/branch/main/graph/badge.svg" />
 	</a> -->
-	<a href="https://discord.gg/kzet32U">
-		<img alt="Discord Chat" src="https://img.shields.io/discord/501533080880676864.svg">
-	</a>
 	<a href="https://github.com/MontFerret/lab/releases">
 		<img alt="Lab release" src="https://img.shields.io/github/release/MontFerret/lab.svg">
 	</a>
@@ -1496,4 +1493,4 @@ Lab is licensed under the [Apache License 2.0](LICENSE).
 
 For more information about Ferret and FQL, visit the [Ferret documentation](https://www.montferret.dev/docs/).
 
-Join the community on [Discord](https://discord.gg/kzet32U) for support and discussions.
+Ask questions about Lab in [GitHub Discussions](https://github.com/MontFerret/ferret/discussions).
